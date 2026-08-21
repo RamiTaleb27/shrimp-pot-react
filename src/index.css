@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink font-body;
+}
+
+::selection {
+  background: #d8432b;
+  color: #f3eee1;
+}
+
+.text-outline-sauce {
+  text-shadow: 0.05em 0.05em 0 #d8432b;
+}
+
+.dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.torn-edge {
+  clip-path: polygon(
+    0% 40%,
+    3% 20%,
+    6% 45%,
+    9% 15%,
+    12% 40%,
+    15% 10%,
+    18% 38%,
+    21% 22%,
+    24% 46%,
+    27% 12%,
+    30% 40%,
+    33% 18%,
+    36% 44%,
+    39% 24%,
+    42% 48%,
+    45% 14%,
+    48% 40%,
+    51% 20%,
+    54% 44%,
+    57% 16%,
+    60% 42%,
+    63% 24%,
+    66% 46%,
+    69% 18%,
+    72% 40%,
+    75% 12%,
+    78% 44%,
+    81% 22%,
+    84% 46%,
+    87% 16%,
+    90% 40%,
+    93% 20%,
+    96% 44%,
+    100% 30%,
+    100% 100%,
+    0% 100%
+  );
+}
+
+.btn-primary-shadow {
+  box-shadow: 0 4px 0 #b3341f;
+}
